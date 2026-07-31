@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="aria-app.AppHost/aria-app.AppHost.csproj" />
+  <Project Path="aria-app.ServiceDefaults/aria-app.ServiceDefaults.csproj" />
+</Solution>
