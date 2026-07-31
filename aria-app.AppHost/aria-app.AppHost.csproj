@@ -8,4 +8,8 @@
     <UserSecretsId>67ffeb02-866e-4bea-aaef-d30debeff501</UserSecretsId>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.JavaScript" Version="13.4.6" />
+  </ItemGroup>
+
 </Project>
